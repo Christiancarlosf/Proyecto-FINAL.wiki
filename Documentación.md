@@ -18,7 +18,23 @@ Por otro lado tenemos el dataset [US Weather Events (2016 - 2021)](https://www.k
 
 # Desarrollo de concepto
 
+¿Cómo entendió el contexto en el que se inserta su proyecto?
+¿Investigación de usuarios?
+¿Inmersión en un contexto?
+¿Escenarios?
+¿Derivas?
+¿Metodología y aproximación?
+¿Prototipos iniciales?
+
+
 # Diseño e implementación
+
+De manera general: ¿qué fue lo que diseñó?
+Desarrollo del diseño: Experimentos y demos: haciendo claridad en qué fue lo que diseñó y por qué. Dependiendo de la relevancia, puede incluir las iteraciones que sean necesarias para exponer claramente el proceso. [incluya información extra en el apéndice]
+Fotos/ilustraciones/capturas de pantalla (donde aplique)
+Código (si aplica)
+Esquemáticos (si aplica)
+Pruebas (si aplica)
 
 ## Arquitectura del sistema
 
@@ -34,4 +50,21 @@ Por otro lado tenemos el dataset [US Weather Events (2016 - 2021)](https://www.k
 
 # Evaluación y análisis
 
+¿Cómo le fue en la exploración del tema/pregunta de proyecto que usted decidió examinar?
+¿Dónde obtuvo éxito y como?
+¿Dónde no fue exitoso? ¿Qué falló?, ¿por qué y cómo pudo haber sido diferente?
+¿Cómo puede esto ser posible en términos de negocios o económicos?, ¿consideracioes ambientales?
+Hallazgos importantes
+
+
 # Conclusiones finales
+
+Lugar del proyecto en el diseño (y otros campos)
+Pasos siguientes – Si usted sigue trabajando en esto, ¿qué haría enseguida?
+
+# Material final
+
+Referencias
+Bibliografía
+Apéndices
+
