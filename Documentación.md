@@ -72,24 +72,29 @@ FUERA DE ALCANCE:
 
 # Diseño e implementación
 
-De manera general: ¿qué fue lo que diseñó?
-Desarrollo del diseño: Experimentos y demos: haciendo claridad en qué fue lo que diseñó y por qué. Dependiendo de la relevancia, puede incluir las iteraciones que sean necesarias para exponer claramente el proceso. [incluya información extra en el apéndice]
-Fotos/ilustraciones/capturas de pantalla (donde aplique)
-Código (si aplica)
-Esquemáticos (si aplica)
-Pruebas (si aplica)
+Pasos completados:
+1. Creación del DW:
 
-## Arquitectura del sistema
+BigQuery es un servicio de data warehouse moderno, que actúa como pieza central en muchas arquitecturas de datos en Google Cloud. Nuestra solución migra el archivo de datos a un Datalake, lo analiza, transforma los datos y los ingesta en el Data Warehouse con los resultados del post-procesamiento.
 
-## Integración de datos
+![Imagen código](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/creacionDW.png)
 
-## Datos recepcionados 
+2. Google Cloud Storage --> Data Lake
 
-## Almacenamiento en la nube 
+![Data Lake](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datalake.png)
 
-## Datawarehouse
+3. Google BigQuery --> Data Warehouse
 
-## Consultas a la BD 
+![Data WareHouse](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datawarehouse.png)
+
+4. Automatización del DW
+
+![Automatizar DW](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/automatizarDW.png)
+
+5. Flujo de Datos
+
+![Flujo Datos](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/FlujoDatos.png)
+
 
 # Evaluación y análisis
 
