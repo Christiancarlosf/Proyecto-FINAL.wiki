@@ -5,6 +5,8 @@ Encontrará la descripción detallada del proyecto en el siguiente link: [Proyec
 
 # Introducción
 Esta investigación está encaminada a afianzar los conocimientos adquiridos dentro del bootcamp que se enfocan en la metodología de análisis de big-data y sus diferentes pasos: Data Description, Data Cleaning, ETL, Testing/Monitoring, Pipelines, Data Lake, Data WareHouse, Reporting, Dashboards, Storytelling.
+
+
 El tema escogido sobre tráfico aéreo nos presenta el reto de desarrollar algoritmos que permitan optimizar la red de transporte aéreo en términos de resiliencia y el entender si existe una correlación de propagación de los retrasos a nivel de red. Una mejora de la que se verán beneficiados los pasajeros al contar con información más precisa y permitir a las aerolíneas actuar en consecuencia y mejorar así sus indicadores económicos al reducir costes y aumentar ingresos con la mejora en la puntualidad de los vuelos.
 
 # Estado del Arte (Background research)
