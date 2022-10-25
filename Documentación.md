@@ -18,13 +18,56 @@ Por otro lado tenemos el dataset [US Weather Events (2016 - 2021)](https://www.k
 
 # Desarrollo de concepto
 
-¿Cómo entendió el contexto en el que se inserta su proyecto?
-¿Investigación de usuarios?
-¿Inmersión en un contexto?
-¿Escenarios?
-¿Derivas?
-¿Metodología y aproximación?
-¿Prototipos iniciales?
+Se procedió siguiendo los siguientes pasos:
+
+1. Definición de la situación actual:
+
+> Retraso y suspensión de vuelos por varios factores:
+> * Incertidumbre sobre el mercado de vuelos comerciales(post-covid).
+> * Estado del clima y otros.
+> * Falla en los itinerarios.
+> * Problemas técnicos
+
+2. Definición de objetivos:
+> * Describir la variabilidad en la cancelación de vuelos y factores que intervienen en la misma.
+> * Describir a través de mapas la realidad, la concentración de vuelos, principales destinos y las rutas mas frecuentes teniendo como punto de origen EE.UU
+
+3. Definición de alcances:
+> * El presente estudio enfocará su análisis en vuelos nacionales tomando como punto de origen únicamente EEUU, por concentrar el mayor tránsito aéreo.
+> * El estudio además incluirá un análisis en base a datos respecto a los factores externos como los climatológicos, tráfico aéreo, cierre de aeropuertos, etc. y factores internos como fallas en los itinerarios, problemas técnicos.
+
+FUERA DE ALCANCE:
+* El proyecto no  abordará información sobre vuelos pertenecientes a países fuera de EEUU, ni en los itinerarios por problemas técnicos.
+
+4. Propuesta de Solución:
+
+> La propuesta sería implementar una arquitectura de datos compuesta por un Cloud Data Lake(GCS) como repositorio único de los datos iniciales(raw data) con pipelines ETL automatizados y orquestados para depositar los datos que estén listos (processed data) en un Data Warehouse (GBQ) para aplicarle BI y ejecutar los dashboards(PowerBI) para asi tener con claridad los datos analizados. 
+
+5. Herramientas:
+
+> * Apache Airflow
+> * Python
+> * Google Cloud Platform
+> * PowerBi
+ 
+6. Metodología de trabajo
+> Durante el desarrollo de este proyecto usaremos la metodología ágil Scrum, estableciendo dailys que durarán 15 min, donde cada integrante informará de avances, oportunidades, y la tarea diaria.
+
+7. Etapas del proyecto
+* Semana1:
+> * kickoff del proyecto
+> * Indagación del tema
+> * Objetivos
+* Semana 2:
+> * Creación del Data Lake
+> * Creación del Data Warehouse
+> * EDA
+* Semana 3:
+> * Reportes
+> * Storytelling
+* Semana 4:
+> * Demo final
+> * Documentación
 
 
 # Diseño e implementación
