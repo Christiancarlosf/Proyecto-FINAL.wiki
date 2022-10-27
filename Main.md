@@ -81,7 +81,9 @@ Para ver nuestro proceso EDA:
 
 2. Conexión al API de Kaggle con un Json.Key para la descarga de nuestros datos mediante un script.
 ![Kaggle Connection ](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/ApiKaggle.png)
+
 3. Creación del bucket de Google Data Storage que actua como repositorio unico de todo tipo de datos y su conexión mediante la API y libreria de gcloud con una cuenta de servicio json, mejor conocido como Data Lake.
+![Data Lake](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/DataLake.png)
 
 Cloud Storage es ideal para funcionar como el repositorio de almacenamiento central por muchas razones.
 
@@ -99,6 +101,7 @@ Repositorio central: se ofrece una ubicación central para almacenar y acceder a
 Seguridad: dado que los data lakes están diseñados para almacenar todo tipo de datos, las empresas esperan que las capacidades de control de acceso sean sólidas para garantizar que sus datos no caigan en las manos equivocadas. En Cloud Storage se ofrecen una serie de mecanismos para implementar un control de acceso detallado sobre tus activos de datos.
 
 4. Extract/Extracción y transform/transformación de datos hacia el Data Lake mediante un script con conexión a gcloud.
+![ET](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Ingest%20DataLake.png)
 
 
 5. Creación del Data Warehouse en Google BigQuery, datasets y conexión con gcloud.
@@ -122,14 +125,15 @@ Esta solución ofrece las siguientes ventajas:
 - Ahorro económico. El pago por uso y la facturación flexible con detalles de coste para cada proyecto y recurso permiten disminuir el coste de propiedad del almacén de datos corporativos.
 
 6. Load/Carga de datos del Data Lake al Data Warehouse mediante un script y conexión a gcloud.
+![Data Warehouse](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Data%20Warehouse.png)
 
-![Data Warehouse](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datalake.png)
 
 7. Creación de instancia de Airflow en Google Cloud Composer para la ingesta del DAG y su automatización.
 
-![Airflow](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datawarehouse.png)
+![Airflow](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Airflow_Composer.png)
 
 8. Elaboracion del DAG para la automatización y control del proceso. 
+
 
 9. Proceso.
 
