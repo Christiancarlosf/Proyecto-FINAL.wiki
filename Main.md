@@ -133,11 +133,14 @@ Esta solución ofrece las siguientes ventajas:
 ![Airflow](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Airflow_Composer.png)
 
 8. Elaboracion del DAG para la automatización y control del proceso. 
-
+![DAG](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/DAG_code.png)
 
 9. Proceso.
+![FLOW](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Airflow_GCP.png)
 
-10. Salida a BI y ML.
+Resumen Data Arch
+![Data architecture](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Arch_GCP.png)
+
 
 
 
