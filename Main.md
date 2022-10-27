@@ -76,8 +76,7 @@ Pasos completados:
 
 1. Elaboración de EDA preliminar: 
 Se realizó un analisís para tener en cuenta la consistencia de los datos, la relación entre ellos, las categorias numericas y categoricas, las variables y valores faltantes. 
-Para ver nuestro proceso EDA: 
-[EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA)
+![EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/EDA.png)
 
 2. Conexión al API de Kaggle con un Json.Key para la descarga de nuestros datos mediante un script.
 ![Kaggle Connection ](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/ApiKaggle.png)
@@ -141,8 +140,9 @@ Esta solución ofrece las siguientes ventajas:
 Resumen Data Arch
 ![Data architecture](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Arch_GCP.png)
 
-
-
+[EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA)
+[ETL](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/ETL)
+[DAG](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/Dag)
 
 
 # Evaluación y análisis
