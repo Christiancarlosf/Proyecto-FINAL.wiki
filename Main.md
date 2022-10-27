@@ -77,10 +77,10 @@ Pasos completados:
 1. Elaboración de EDA preliminar: 
 Se realizó un analisís para tener en cuenta la consistencia de los datos, la relación entre ellos, las categorias numericas y categoricas, las variables y valores faltantes. 
 Para ver nuestro proceso EDA: 
-[EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/EDA/Analisis%20Preliminar%20EDA.ipynb)
+[EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA)
 
 2. Conexión al API de Kaggle con un Json.Key para la descarga de nuestros datos mediante un script.
-
+![Kaggle Connection ](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/ApiKaggle.png)
 3. Creación del bucket de Google Data Storage que actua como repositorio unico de todo tipo de datos y su conexión mediante la API y libreria de gcloud con una cuenta de servicio json, mejor conocido como Data Lake.
 
 Cloud Storage es ideal para funcionar como el repositorio de almacenamiento central por muchas razones.
