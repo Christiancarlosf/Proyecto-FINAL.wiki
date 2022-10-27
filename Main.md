@@ -145,23 +145,3 @@ Resumen Data Arch
 [DAG](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/Dag)
 
 
-# Evaluación y análisis
-
-¿Cómo le fue en la exploración del tema/pregunta de proyecto que usted decidió examinar?
-¿Dónde obtuvo éxito y como?
-¿Dónde no fue exitoso? ¿Qué falló?, ¿por qué y cómo pudo haber sido diferente?
-¿Cómo puede esto ser posible en términos de negocios o económicos?, ¿consideracioes ambientales?
-Hallazgos importantes
-
-
-# Conclusiones finales
-
-Lugar del proyecto en el diseño (y otros campos)
-Pasos siguientes – Si usted sigue trabajando en esto, ¿qué haría enseguida?
-
-# Material final
-
-Referencias
-Bibliografía
-Apéndices
-
