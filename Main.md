@@ -73,27 +73,68 @@ FUERA DE ALCANCE:
 # Diseño e implementación
 
 Pasos completados:
-1. Creación del DW:
+
+1. Elaboración de EDA preliminar: 
+Se realizó un analisís para tener en cuenta la consistencia de los datos, la relación entre ellos, las categorias numericas y categoricas, las variables y valores faltantes.
+Para ver nuestro proceso EDA: 
+
+2. Conexión al API de Kaggle con un Json.Key para la descarga de nuestros datos mediante un script.
+
+3. Creación del bucket de Google Data Storage que actua como repositorio unico de todo tipo de datos y su conexión mediante la API y libreria de gcloud con una cuenta de servicio json, mejor conocido como Data Lake.
+
+Cloud Storage es ideal para funcionar como el repositorio de almacenamiento central por muchas razones.
+
+Rendimiento y durabilidad: con Cloud Storage puedes comenzar con unos cuantos archivos pequeños y hacer crecer el data lake hasta exabytes de tamaño. En Cloud Storage se admiten transferencias de alto volumen de datos nuevos y alto volumen de consumo de datos almacenados.
+Si bien el rendimiento es crítico para un data lake, la durabilidad es aún más importante, y Cloud Storage está diseñado para una durabilidad anual del 99.999999999%.
+
+Coherencia sólida: una característica clave que diferencia a Cloud Storage de muchos otros almacenes de objetos es su compatibilidad con la coherencia sólida en situaciones como operaciones de lectura después de escritura, otorgamiento de acceso a recursos y creación de listas de depósitos y objetos. Sin esta coherencia, debes implementar soluciones alternativas complejas que requieren mucho tiempo a fin de determinar cuándo los datos están disponibles para el procesamiento.
+
+Eficacia en costos: en Cloud Storage se proporciona un número de clases de almacenamiento a precios múltiples para adaptarse a diferentes patrones de acceso y necesidades de disponibilidad, y también ofrecer la flexibilidad a fin de equilibrar el costo y la frecuencia del acceso a los datos. Sin sacrificar el rendimiento, puedes acceder a los datos de estas clases de almacenamiento diferentes mediante una API coherente. Por ejemplo, puedes almacenar datos que se usan con poca frecuencia en una clase de almacenamiento de bajo costo y acceder a ellos más adelante, tal vez a fin de recopilar datos de entrenamiento para el aprendizaje automático con una latencia menor que un segundo.
+
+Procesamiento flexible: en Cloud Storage se proporciona integración nativa con una serie de servicios potentes de Google Cloud, como BigQuery(ecosistema Hadoop), lo que te brinda flexibilidad para elegir la herramienta adecuada a fin de analizar tus datos.
+
+Repositorio central: se ofrece una ubicación central para almacenar y acceder a los datos de los equipos y departamentos. De esa forma, Cloud Storage te ayuda a evitar los sistemas aislados de datos que deben mantenerse sincronizados.
+
+Seguridad: dado que los data lakes están diseñados para almacenar todo tipo de datos, las empresas esperan que las capacidades de control de acceso sean sólidas para garantizar que sus datos no caigan en las manos equivocadas. En Cloud Storage se ofrecen una serie de mecanismos para implementar un control de acceso detallado sobre tus activos de datos.
+
+4. Extract/Extracción y transform/transformación de datos hacia el Data Lake mediante un script con conexión a gcloud.
+
+
+5. Creación del Data Warehouse en Google BigQuery, datasets y conexión con gcloud.
 
 BigQuery es un servicio de data warehouse moderno, que actúa como pieza central en muchas arquitecturas de datos en Google Cloud. Nuestra solución migra el archivo de datos a un Datalake, lo analiza, transforma los datos y los ingesta en el Data Warehouse con los resultados del post-procesamiento.
 
-![Imagen código](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/creacionDW.png)
+¿Por que Google BigQuery?
 
-2. Google Cloud Storage --> Data Lake
+BigQuery se basa en una arquitectura distribuida de tenencia múltiple que usa una pequeña parte de un clúster de proceso supergrande. Esta escala enorme es lo que permite a la solución ejecutar de forma rápida hasta las consultas más grandes y complejas. Incluso cuando se pase de consultar terabytes a pentabytes, BigQuery proporcionará respuestas satisfactorias.
 
-![Data Lake](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datalake.png)
+Esta solución ofrece las siguientes ventajas:
 
-3. Google BigQuery --> Data Warehouse
+- Escalabilidad. Se pueden escalar desde unos pocos megabytes hasta cientos de petabytes de manera horizontal y con alto rendimiento.
 
-![Data WareHouse](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datawarehouse.png)
+- Simplicidad. Es una solución muy sencilla de usar y que, al funcionar como servicio gestionado, permite despreocuparse de la gestión del almacenamiento y de la computación. Además, cualquier analista puede realizar consultas sin necesidad de expertos.
 
-4. Automatización del DW
+- Compatibilidad. Permite compartir el acceso a los datos y resultados a un grupo amplio de usuarios. Se incluyen conjuntos de datos públicos y comerciales para enriquecer los análisis.
 
-![Automatizar DW](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/automatizarDW.png)
+- Seguridad. Los datos se encuentran cifrados e, incluso con las propias claves, para garantizar la máxima protección de los mismos. Además, la gestión de acceso es granular y permite definir qué usuarios pueden acceder a los datos, cómo y en cada momento.
 
-5. Flujo de Datos
+- Ahorro económico. El pago por uso y la facturación flexible con detalles de coste para cada proyecto y recurso permiten disminuir el coste de propiedad del almacén de datos corporativos.
 
-![Flujo Datos](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/FlujoDatos.png)
+6. Load/Carga de datos del Data Lake al Data Warehouse mediante un script y conexión a gcloud.
+
+![Data Warehouse](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datalake.png)
+
+7. Creación de instancia de Airflow en Google Cloud Composer para la ingesta del DAG y su automatización.
+
+![Airflow](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/datawarehouse.png)
+
+8. Elaboracion del DAG para la automatización y control del proceso. 
+
+9. Proceso.
+
+10. Salida a BI y ML.
+
+
 
 
 # Evaluación y análisis
