@@ -76,7 +76,8 @@ Pasos completados:
 
 1. Elaboración de EDA preliminar: 
 Se realizó un analisís para tener en cuenta la consistencia de los datos, la relación entre ellos, las categorias numericas y categoricas, las variables y valores faltantes.
-Para ver nuestro proceso EDA: [EDA] (https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA)
+Para ver nuestro proceso EDA: [EDA]
+(https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA)
 
 2. Conexión al API de Kaggle con un Json.Key para la descarga de nuestros datos mediante un script.
 
