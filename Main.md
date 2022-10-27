@@ -137,11 +137,12 @@ Esta solución ofrece las siguientes ventajas:
 9. Proceso.
 ![FLOW](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Airflow_GCP.png)
 
-Resumen Data Arch
+#Resumen Data Arch
+
 ![Data architecture](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/Arch_GCP.png)
 
-[EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA)
+[EDA](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/EDA) 
 [ETL](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/ETL)
 [DAG](https://github.com/Christiancarlosf/Proyecto-FINAL/tree/main/Dag)
-
+Video de proceso [VIDEO](https://github.com/Christiancarlosf/Proyecto-FINAL/blob/main/images/ETLPROCESS.mp4)
 
